@@ -1,0 +1,224 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Interactive navigation menu with scroll and hover effects — a premium modern web experience.">
+  <title>Interactive Navigation Menu</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Outfit:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <!-- ===== NAVIGATION ===== -->
+  <nav id="navbar" class="navbar">
+    <div class="nav-container">
+      <a href="#hero" class="nav-logo" id="nav-logo">
+        <span class="logo-icon">◆</span>
+        <span class="logo-text">Stellar</span>
+      </a>
+      <ul class="nav-links" id="nav-links">
+        <li><a href="#hero" class="nav-link active" data-section="hero">Home</a></li>
+        <li><a href="#features" class="nav-link" data-section="features">Features</a></li>
+        <li><a href="#about" class="nav-link" data-section="about">About</a></li>
+        <li><a href="#services" class="nav-link" data-section="services">Services</a></li>
+        <li><a href="#contact" class="nav-link" data-section="contact">Contact</a></li>
+      </ul>
+      <button class="nav-cta" id="nav-cta">Get Started</button>
+      <button class="nav-toggle" id="nav-toggle" aria-label="Toggle navigation menu">
+        <span class="hamburger-line"></span>
+        <span class="hamburger-line"></span>
+        <span class="hamburger-line"></span>
+      </button>
+    </div>
+    <!-- Scroll progress indicator -->
+    <div class="scroll-progress" id="scroll-progress"></div>
+  </nav>
+  <!-- ===== HERO SECTION ===== -->
+  <section id="hero" class="section hero-section">
+    <div class="hero-bg-orbs">
+      <div class="orb orb-1"></div>
+      <div class="orb orb-2"></div>
+      <div class="orb orb-3"></div>
+    </div>
+    <div class="hero-content">
+      <span class="hero-badge">✦ Next-Gen Navigation</span>
+      <h1 class="hero-title">
+        Experience the <span class="gradient-text">Interactive</span> Navigation
+      </h1>
+      <p class="hero-subtitle">
+        Scroll down to see the navbar transform. Hover over menu items for stunning micro-animations.
+        A seamless blend of design and interactivity.
+      </p>
+      <div class="hero-actions">
+        <a href="#features" class="btn btn-primary">Explore Features</a>
+        <a href="#about" class="btn btn-outline">Learn More</a>
+      </div>
+      <div class="scroll-hint" id="scroll-hint">
+        <span>Scroll to explore</span>
+        <div class="scroll-mouse">
+          <div class="scroll-wheel"></div>
+        </div>
+      </div>
+    </div>
+  </section>
+  <!-- ===== FEATURES SECTION ===== -->
+  <section id="features" class="section features-section">
+    <div class="section-container">
+      <span class="section-tag">Features</span>
+      <h2 class="section-title">What Makes It <span class="gradient-text">Special</span></h2>
+      <p class="section-subtitle">Every detail is crafted for a premium, immersive experience.</p>
+      <div class="features-grid">
+        <div class="feature-card" data-aos="fade-up">
+          <div class="feature-icon">🎨</div>
+          <h3>Dynamic Theming</h3>
+          <p>The navbar smoothly transitions from transparent to a frosted-glass backdrop as you scroll down.</p>
+        </div>
+        <div class="feature-card" data-aos="fade-up">
+          <div class="feature-icon">✨</div>
+          <h3>Hover Animations</h3>
+          <p>Each menu item responds with vibrant gradient underlines and color shifts on hover.</p>
+        </div>
+        <div class="feature-card" data-aos="fade-up">
+          <div class="feature-icon">📍</div>
+          <h3>Active Section Tracking</h3>
+          <p>The current section is highlighted in real-time using the Intersection Observer API.</p>
+        </div>
+        <div class="feature-card" data-aos="fade-up">
+          <div class="feature-icon">📱</div>
+          <h3>Fully Responsive</h3>
+          <p>Sleek hamburger menu on mobile with smooth slide-in animations and touch-friendly targets.</p>
+        </div>
+        <div class="feature-card" data-aos="fade-up">
+          <div class="feature-icon">⚡</div>
+          <h3>Scroll Progress</h3>
+          <p>A gradient progress bar at the bottom of the navbar shows how far you've scrolled.</p>
+        </div>
+        <div class="feature-card" data-aos="fade-up">
+          <div class="feature-icon">🚀</div>
+          <h3>Smooth Scrolling</h3>
+          <p>Clicking a nav link scrolls you to the section with buttery-smooth easing.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+  <!-- ===== ABOUT SECTION ===== -->
+  <section id="about" class="section about-section">
+    <div class="section-container about-grid">
+      <div class="about-content">
+        <span class="section-tag">About</span>
+        <h2 class="section-title">Crafted with <span class="gradient-text">Precision</span></h2>
+        <p>
+          This navigation menu is built entirely with vanilla HTML, CSS, and JavaScript — no frameworks, no libraries. 
+          Every animation, every transition, and every interaction is hand-crafted to deliver a premium feel.
+        </p>
+        <p>
+          The glassmorphism effect, gradient accents, and micro-animations create an interface that feels alive and responsive 
+          to user interaction, setting the standard for modern web navigation.
+        </p>
+        <div class="about-stats">
+          <div class="stat">
+            <span class="stat-number">0</span>
+            <span class="stat-label">Dependencies</span>
+          </div>
+          <div class="stat">
+            <span class="stat-number">60</span>
+            <span class="stat-label">FPS Animations</span>
+          </div>
+          <div class="stat">
+            <span class="stat-number">100</span>
+            <span class="stat-label">Accessibility Score</span>
+          </div>
+        </div>
+      </div>
+      <div class="about-visual">
+        <div class="about-card-stack">
+          <div class="about-floating-card card-1">
+            <div class="card-glow"></div>
+            <span>Transparent → Frosted</span>
+          </div>
+          <div class="about-floating-card card-2">
+            <div class="card-glow"></div>
+            <span>Hover Effects</span>
+          </div>
+          <div class="about-floating-card card-3">
+            <div class="card-glow"></div>
+            <span>Scroll Tracking</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+  <!-- ===== SERVICES SECTION ===== -->
+  <section id="services" class="section services-section">
+    <div class="section-container">
+      <span class="section-tag">Services</span>
+      <h2 class="section-title">Built for <span class="gradient-text">Every Project</span></h2>
+      <p class="section-subtitle">Adaptable navigation patterns for any type of website or application.</p>
+      <div class="services-grid">
+        <div class="service-card">
+          <div class="service-number">01</div>
+          <h3>Landing Pages</h3>
+          <p>Perfect one-page scrolling navigation with section tracking and smooth transitions.</p>
+          <div class="service-line"></div>
+        </div>
+        <div class="service-card">
+          <div class="service-number">02</div>
+          <h3>SaaS Dashboards</h3>
+          <p>Compact, always-visible navigation that stays out of the way while remaining accessible.</p>
+          <div class="service-line"></div>
+        </div>
+        <div class="service-card">
+          <div class="service-number">03</div>
+          <h3>E-Commerce</h3>
+          <p>Sticky navigation with mega-menu support, cart icons, and dynamic search integration.</p>
+          <div class="service-line"></div>
+        </div>
+        <div class="service-card">
+          <div class="service-number">04</div>
+          <h3>Portfolios</h3>
+          <p>Minimal, elegant navigation that complements creative content without overpowering it.</p>
+          <div class="service-line"></div>
+        </div>
+      </div>
+    </div>
+  </section>
+  <!-- ===== CONTACT / FOOTER SECTION ===== -->
+  <section id="contact" class="section contact-section">
+    <div class="section-container contact-container">
+      <span class="section-tag">Contact</span>
+      <h2 class="section-title">Let's Build Something <span class="gradient-text">Amazing</span></h2>
+      <p class="section-subtitle">Ready to elevate your website's navigation? Reach out today.</p>
+      <form class="contact-form" id="contact-form" onsubmit="return false;">
+        <div class="form-row">
+          <div class="form-group">
+            <label for="name">Name</label>
+            <input type="text" id="name" placeholder="Your name" autocomplete="name">
+          </div>
+          <div class="form-group">
+            <label for="email">Email</label>
+            <input type="email" id="email" placeholder="you@example.com" autocomplete="email">
+          </div>
+        </div>
+        <div class="form-group">
+          <label for="message">Message</label>
+          <textarea id="message" rows="5" placeholder="Tell us about your project..."></textarea>
+        </div>
+        <button type="submit" class="btn btn-primary btn-full">Send Message</button>
+      </form>
+    </div>
+  </section>
+  <!-- ===== FOOTER ===== -->
+  <footer class="footer">
+    <div class="section-container footer-content">
+      <div class="footer-brand">
+        <span class="logo-icon">◆</span>
+        <span class="logo-text">Stellar</span>
+      </div>
+      <p class="footer-copy">&copy; 2026 Stellar. Crafted with care.</p>
+    </div>
+  </footer>
+  <script src="script.js"></script>
+</body>
+</html>
